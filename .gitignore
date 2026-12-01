@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+outputs/checkpoints/
+outputs_quick/
+.ipynb_checkpoints/
+outputs/metrics/real_feats.npy
