@@ -1,0 +1,130 @@
+{
+  "ae": {
+    "model": "Vanilla AE",
+    "n_params": 435536,
+    "train_time_per_epoch_s": 1.423361563682556,
+    "stability": {
+      "final_train_loss": 0.007883056873721735,
+      "final_val_loss": 0.008242022599492754,
+      "rel_change_last5": 0.020058604000596777,
+      "min_val_epoch": 30,
+      "n_epochs": 30
+    },
+    "latent_dim": 64,
+    "test_mse": 0.008182916790246964,
+    "test_psnr": 21.90900421142578,
+    "test_ssim": 0.7425011396408081,
+    "latency_ms_batch64": 0.18432140350341797,
+    "latency_kind": "rekonstruksi 64 citra (encoder+decoder)",
+    "latent_active_fraction": 0.6699754595756531,
+    "latent_mean_l1_per_sample": 152.9438018798828,
+    "fid": null
+  },
+  "sparse_ae": {
+    "model": "Sparse AE",
+    "n_params": 435536,
+    "train_time_per_epoch_s": 1.4501577615737915,
+    "stability": {
+      "final_train_loss": 0.010107210280639784,
+      "final_val_loss": 0.010491450223539556,
+      "rel_change_last5": 0.020889112627213186,
+      "min_val_epoch": 30,
+      "n_epochs": 30
+    },
+    "latent_dim": 64,
+    "test_mse": 0.009628690779209137,
+    "test_psnr": 21.15125846862793,
+    "test_ssim": 0.7116863131523132,
+    "latency_ms_batch64": 0.327455997467041,
+    "latency_kind": "rekonstruksi 64 citra (encoder+decoder)",
+    "latent_active_fraction": 0.4450870454311371,
+    "latent_mean_l1_per_sample": 7.778461456298828,
+    "fid": null
+  },
+  "vae": {
+    "model": "VAE",
+    "n_params": 451984,
+    "train_time_per_epoch_s": 1.744227663675944,
+    "stability": {
+      "final_train_loss": 240.87164641462053,
+      "final_val_loss": 241.96616366141183,
+      "rel_change_last5": 0.0013444171630461047,
+      "min_val_epoch": 30,
+      "n_epochs": 30
+    },
+    "latent_dim": 64,
+    "test_mse": 0.013212193734943867,
+    "test_psnr": 19.635936737060547,
+    "test_ssim": 0.6473334431648254,
+    "latency_ms_batch64": 0.09205341339111328,
+    "latency_kind": "generate 64 sampel dari prior (decoder)",
+    "fid": 91.67549645845293,
+    "diversity_l2": 8.689672470092773,
+    "diversity_l2_real": 11.343621253967285
+  },
+  "gan": {
+    "model": "Vanilla GAN",
+    "n_params": 2946577,
+    "train_time_per_epoch_s": 3.348862428665161,
+    "stability": {
+      "g_loss_mean_last10": 0.9168710934502737,
+      "g_loss_std_last10": 0.006879625329655254,
+      "d_loss_mean_last10": 1.2768238319396974,
+      "d_loss_std_last10": 0.002251236807198401,
+      "d_real_prob_final": 0.5528220974377224,
+      "d_fake_prob_final": 0.44862739525522505
+    },
+    "latent_dim": 100,
+    "test_mse": null,
+    "test_psnr": null,
+    "test_ssim": null,
+    "latency_ms_batch64": 0.23249387741088867,
+    "latency_kind": "generate 64 sampel (1 langkah)",
+    "fid": 118.74287385803595,
+    "diversity_l2": 10.995722770690918,
+    "diversity_l2_real": 11.343621253967285
+  },
+  "dcgan": {
+    "model": "DCGAN",
+    "n_params": 1920194,
+    "train_time_per_epoch_s": 16.606821386019387,
+    "stability": {
+      "g_loss_mean_last10": 0.9468646763699395,
+      "g_loss_std_last10": 0.010158090916699964,
+      "d_loss_mean_last10": 1.2388438091141838,
+      "d_loss_std_last10": 0.007814975883454168,
+      "d_real_prob_final": 0.5632491831098284,
+      "d_fake_prob_final": 0.43642531255313327
+    },
+    "latent_dim": 100,
+    "test_mse": null,
+    "test_psnr": null,
+    "test_ssim": null,
+    "latency_ms_batch64": 10.189080238342285,
+    "latency_kind": "generate 64 sampel (1 langkah)",
+    "fid": 28.724903368909793,
+    "diversity_l2": 11.374113082885742,
+    "diversity_l2_real": 11.343621253967285
+  },
+  "ddpm": {
+    "model": "DDPM",
+    "n_params": 4154241,
+    "train_time_per_epoch_s": 55.97997736930847,
+    "stability": {
+      "final_train_loss": 0.03641046908923558,
+      "final_val_loss": 0.0356404803948743,
+      "rel_change_last5": -0.012838873240910277,
+      "min_val_epoch": 25,
+      "n_epochs": 30
+    },
+    "latent_dim": "28x28",
+    "test_mse": null,
+    "test_psnr": null,
+    "test_ssim": null,
+    "latency_ms_batch64": 12140.271306037903,
+    "latency_kind": "generate 64 sampel (1000 langkah denoising)",
+    "fid": 12.877316109217247,
+    "diversity_l2": 10.967789649963379,
+    "diversity_l2_real": 11.343621253967285
+  }
+}
